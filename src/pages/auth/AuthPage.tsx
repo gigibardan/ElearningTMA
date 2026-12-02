@@ -104,7 +104,7 @@ const AuthPage = () => {
       >
         <Card className="shadow-2xl">
           <CardHeader className="text-center">
-            <CardTitle className="text-2xl">TechMinds Academy</CardTitle>
+            <CardTitle className="text-2xl">ArkyEdu</CardTitle>
             <CardDescription>
               Intră în contul tău sau creează unul nou
             </CardDescription>

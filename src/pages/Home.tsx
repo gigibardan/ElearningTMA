@@ -87,8 +87,8 @@ const Home = () => {
 
                   {/* Logo with refined styling */}
                   <img
-                    src="https://techminds-academy.ro/assets/images/logo-techminds-academy.webp"
-                    alt="TechMinds Academy Logo"
+                    src="/logo.svg"
+                    alt="ArkyEdu Logo"
                     className="relative z-10 max-w-full h-auto max-h-80 object-contain filter drop-shadow-2xl"
                   />
 
@@ -380,7 +380,7 @@ const Home = () => {
                 <div className="relative">
                   <div className="absolute inset-0 bg-gradient-to-t from-amber-600/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-0"></div>
                   <img
-                    src="https://techminds-academy.ro/assets/images/scratch.webp"
+                    src="/assets/images/scratch/logoscratch.webp"
                     alt="Scratch pentru începători"
                     className="w-full h-52 object-cover object-center transition-transform group-hover:scale-105"
                   />
@@ -440,7 +440,7 @@ const Home = () => {
                 <div className="relative">
                   <div className="absolute inset-0 bg-gradient-to-t from-green-600/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-0"></div>
                   <img
-                    src="https://techminds-academy.ro/assets/images/minecraft.png"
+                    src="/assets/images/mcreator/minecraft-logo.webp"
                     alt="Minecraft Modding"
                     className="w-full h-52 object-cover object-center transition-transform group-hover:scale-105"
                   />
@@ -500,7 +500,7 @@ const Home = () => {
                 <div className="relative">
                   <div className="absolute inset-0 bg-gradient-to-t from-blue-600/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity z-0"></div>
                   <img
-                    src="https://techminds-academy.ro/assets/images/appInventor.webp"
+                    src="/assets/images/appinventor/app-inventor-logo.jpg"
                     alt="App Inventor"
                     className="w-full h-52 object-cover object-center transition-transform group-hover:scale-105"
                   />

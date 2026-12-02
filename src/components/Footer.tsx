@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Youtube, Mail, MapPin, Phone } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Mail } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -12,7 +12,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Despre noi */}
           <div>
-            <h3 className="text-white text-xl font-bold mb-6">TechMinds Academy</h3>
+            <h3 className="text-white text-xl font-bold mb-6">ArkyEdu</h3>
             <p className="mb-6">
               Ajutăm copiii să treacă de la consumatori la creatori de tehnologie prin metode de învățare interactive și proiecte practice.
             </p>
@@ -97,17 +97,9 @@ const Footer = () => {
           <div>
             <h3 className="text-white text-xl font-bold mb-6">Contact</h3>
             <ul className="space-y-4">
-              <li className="flex items-start">
-                <MapPin className="h-6 w-6 mr-3 text-gray-400 flex-shrink-0" />
-                <span>Strada Știrbei Vodă, Nr. 26-28, Etaj 3, Union Business Center Sector 1, București</span>
-              </li>
-              <li className="flex items-center">
-                <Phone className="h-6 w-6 mr-3 text-gray-400 flex-shrink-0" />
-                <span>+40 758 707 448</span>
-              </li>
               <li className="flex items-center">
                 <Mail className="h-6 w-6 mr-3 text-gray-400 flex-shrink-0" />
-                <span>office@techminds-academy.ro</span>
+                <span>contact@arkyedu.com</span>
               </li>
             </ul>
           </div>
@@ -117,7 +109,7 @@ const Footer = () => {
 
         <div className="text-center">
           <p className="text-gray-500">
-            © {currentYear} TechMinds Academy. Toate drepturile rezervate.
+            © {currentYear} ArkyEdu. Toate drepturile rezervate.
           </p>
         </div>
       </div>

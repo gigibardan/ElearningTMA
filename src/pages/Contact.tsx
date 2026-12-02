@@ -8,7 +8,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail } from 'lucide-react';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -88,30 +88,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <h3 className="font-semibold text-lg">Email</h3>
-                      <p className="text-gray-600">contact@techminds-academy.ro</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start">
-                    <div className="bg-course-blue/10 p-3 rounded-full mr-4">
-                      <Phone className="h-6 w-6 text-course-blue" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-lg">Telefon</h3>
-                      <p className="text-gray-600">+40 123 456 789</p>
-                    </div>
-                  </div>
-                  
-                  <div className="flex items-start">
-                    <div className="bg-course-blue/10 p-3 rounded-full mr-4">
-                      <MapPin className="h-6 w-6 text-course-blue" />
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-lg">Adresă</h3>
-                      <p className="text-gray-600">
-                        Str. Exemplu, Nr. 123<br />
-                        București, România
-                      </p>
+                      <p className="text-gray-600">contact@arkyedu.com</p>
                     </div>
                   </div>
                 </div>

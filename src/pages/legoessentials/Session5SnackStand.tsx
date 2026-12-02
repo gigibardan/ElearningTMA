@@ -35,7 +35,7 @@ const Session5SnackStand = () => {
       <section id="intro">
         <h2 className="text-2xl font-bold mb-4">Povestea lecției</h2>
        <p>
-        După ce ai construit roata panoramică și caruselul ceșcuțelor, astăzi adăugăm o nouă atracție în parcul TechMinds: un stand inteligent de gustări care oferă produse delicioase clienților pe baza biletelor colorate.
+        După ce ai construit roata panoramică și caruselul ceșcuțelor, astăzi adăugăm o nouă atracție în parcul ArkyEdu: un stand inteligent de gustări care oferă produse delicioase clienților pe baza biletelor colorate.
         </p>
         <p>
           Tu vei construi un sistem care recunoaște culoarea biletului și livrează gustarea potrivită într-un mod unic!

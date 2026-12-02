@@ -33,7 +33,7 @@ const ProjectStructure = () => {
           <div>
             <h1 className="text-3xl font-bold mb-2">Structura Proiectului</h1>
             <p className="text-muted-foreground">
-              Documentația completă a structurii și funcționalităților platformei TechMinds Academy
+              Documentația completă a structurii și funcționalităților platformei ArkyEdu
             </p>
           </div>
 

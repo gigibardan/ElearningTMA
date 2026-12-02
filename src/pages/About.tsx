@@ -22,7 +22,7 @@ const About = () => {
             >
               <h1 className="text-3xl md:text-4xl font-bold mb-4">Despre noi</h1>
               <p className="text-xl mb-0 max-w-2xl mx-auto">
-                Descoperă povestea TechMinds Academy și misiunea noastră de a introduce copiii în lumea programării
+                Descoperă povestea ArkyEdu și misiunea noastră de a introduce copiii în lumea programării
               </p>
             </motion.div>
           </div>
@@ -41,7 +41,7 @@ const About = () => {
               >
                 <h2 className="text-3xl font-bold mb-6 text-course-blue">Povestea noastră</h2>
                 <p className="text-gray-700 mb-4">
-                  TechMinds Academy a fost fondată în 2020 cu o misiune clară: să facem programarea accesibilă, distractivă și educativă pentru copii și adolescenți. Credem că fiecare copil merită șansa de a învăța abilitățile digitale necesare pentru viitorul lor.
+                  ArkyEdu are o misiune clară: să facem programarea accesibilă, distractivă și educativă pentru copii și adolescenți. Credem că fiecare copil merită șansa de a învăța abilitățile digitale necesare pentru viitorul lor.
                 </p>
                 <p className="text-gray-700 mb-4">
                   Începând cu doar câteva cursuri de Scratch pentru copii, am evoluat rapid pentru a oferi o gamă completă de programe educaționale care acoperă toate aspectele programării, de la limbaje vizuale pentru începători până la dezvoltare web și aplicații mobile pentru elevii mai avansați.

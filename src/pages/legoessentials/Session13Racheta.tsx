@@ -25,7 +25,7 @@ const SessionRocketLauncher = () => {
     >
       <section id="intro">
         <h2 className="text-2xl font-bold mb-4">Scurtă poveste</h2>
-        <p>La finalul vizitei din parcul TechMinds, copiii descoperă o nouă zonă: <strong>platforma de lansare</strong>! Aici vom învăța să simulăm o lansare reală de rachetă folosind motoare și programare LEGO.</p>
+        <p>La finalul vizitei din parcul ArkyEdu, copiii descoperă o nouă zonă: <strong>platforma de lansare</strong>! Aici vom învăța să simulăm o lansare reală de rachetă folosind motoare și programare LEGO.</p>
         <p>Vom construi un mic lansator cu un motor care, la finalul unui countdown 3-2-1, eliberează o piesă LEGO exact ca o rachetă ce decolează.</p>
         <ImageModal src="/assets/images/robotica/Racheta.png" alt="Previzualizare lansator de rachetă" />
       </section>

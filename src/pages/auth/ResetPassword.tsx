@@ -104,8 +104,8 @@ const ResetPassword = () => {
         <div className="bg-white p-8 rounded-lg shadow-xl">
           <div className="text-center mb-6">
             <img 
-              src="https://techminds-academy.ro/assets/images/logo-techminds-sigla.png" 
-              alt="TechMinds Academy Logo" 
+              src="/logo.svg" 
+              alt="ArkyEdu Logo" 
               className="h-16 mx-auto mb-4" 
             />
             <h1 className="text-2xl font-bold text-gray-800">Resetează parola</h1>
@@ -156,7 +156,7 @@ const ResetPassword = () => {
         </div>
         
         <p className="text-white text-center mt-4 text-sm">
-          © {new Date().getFullYear()} TechMinds Academy. Toate drepturile rezervate.
+          © {new Date().getFullYear()} ArkyEdu. Toate drepturile rezervate.
         </p>
       </motion.div>
     </div>

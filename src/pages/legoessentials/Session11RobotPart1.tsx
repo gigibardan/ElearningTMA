@@ -30,7 +30,7 @@ const WalkerRobotPart1 = () => {
         <h2 className="text-2xl font-bold mb-4">Povestea proiectului</h2>
         <p>Acesta este ultimul și cel mai avansat proiect din seria noastră LEGO Spike Essentials.</p>
         <p>Walker Robot marchează o etapă importantă în progresul tău. Vom construi împreună un robot care <strong>merge singur pe propriile picioare</strong>, folosind două motoare și o bază articulată.</p>
-        <p>Imaginăm că acest robot face parte dintr-un laborator de testare a roboților umanoizi din orașul TechMinds. Poate fi un poștaș robot, un companion sau chiar un dansator LEGO!</p>
+        <p>Imaginăm că acest robot face parte dintr-un laborator de testare a roboților umanoizi din orașul ArkyEdu. Poate fi un poștaș robot, un companion sau chiar un dansator LEGO!</p>
 
         <div className="mt-6">
           <ImageModal
@@ -58,7 +58,7 @@ const WalkerRobotPart1 = () => {
 
       <section id="start" className="mt-10">
         <h2 className="text-xl font-bold mb-3">Construiește baza robotului</h2>
-        <p>Deschide PDF-ul cu instrucțiunile oficiale TechMinds și urmează pașii pentru a construi picioarele și partea de jos a robotului.</p>
+        <p>Deschide PDF-ul cu instrucțiunile oficiale ArkyEdu și urmează pașii pentru a construi picioarele și partea de jos a robotului.</p>
         <div className="mt-4">
           <Button asChild className="bg-fuchsia-600 hover:bg-fuchsia-700">
             <a href="/assets/docs/WalkingRobotPart1.pdf" target="_blank">

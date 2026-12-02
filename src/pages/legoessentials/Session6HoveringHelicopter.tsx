@@ -29,7 +29,7 @@ const Session6HoveringHelicopter = () => {
 
       <section id="intro">
         <h2 className="text-2xl font-bold mb-4">Povestea lecției</h2>
-        <p>Parcul de distracții TechMinds tocmai a primit o misiune specială: un elicopter trebuie să livreze provizii și să transporte personaje LEGO între atracțiile din parc.</p> 
+        <p>Parcul de distracții ArkyEdu tocmai a primit o misiune specială: un elicopter trebuie să livreze provizii și să transporte personaje LEGO între atracțiile din parc.</p> 
         <p className="mt-2">În această lecție, vei construi un elicopter LEGO care poate zbura pe loc și accelera la înclinare, folosind un senzor de culoare.</p>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">

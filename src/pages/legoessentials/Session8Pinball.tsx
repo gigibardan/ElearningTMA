@@ -30,7 +30,7 @@ const Session8JuniorPaintball = () => {
     >
       <section id="intro">
         <h2 className="text-2xl font-bold mb-4">Povestea lecției</h2>
-        <p>În parcul TechMinds, distracția atinge un nou nivel! De această dată construim o mini-mașină de tip <strong>Pinball</strong> – jocul în care reflexele și precizia sunt cheia.</p>
+        <p>În parcul ArkyEdu, distracția atinge un nou nivel! De această dată construim o mini-mașină de tip <strong>Pinball</strong> – jocul în care reflexele și precizia sunt cheia.</p>
         <p>Scopul este simplu: împiedică bila să ajungă în poartă! Un ciocănel rotativ va respinge mingea înapoi de fiecare dată când se apropie periculos.</p>
       </section>
 

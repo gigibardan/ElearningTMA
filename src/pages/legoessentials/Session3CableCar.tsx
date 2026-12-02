@@ -25,7 +25,6 @@ const Session3CableCar = () => {
       ]}
       resources={[
         { title: 'Lecția oficială LEGO', url: 'https://spike.legoeducation.com/essential/models/blt0000000000000001' },
-        { title: 'Plan lecție PDF', url: 'https://techminds.ro/pdf/cablecar-plan.pdf' },
       ]}
     >
 

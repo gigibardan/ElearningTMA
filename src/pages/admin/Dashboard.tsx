@@ -67,7 +67,7 @@ const Dashboard: React.FC = () => {
           <div className="flex flex-col md:flex-row md:items-center justify-between mb-8">
             <div>
               <h1 className="text-3xl font-bold">Dashboard Administrator</h1>
-              <p className="text-gray-500">Bine ai venit, {profile?.username}! Administrează platforma TechMinds Academy</p>
+              <p className="text-gray-500">Bine ai venit, {profile?.username}! Administrează platforma ArkyEdu</p>
             </div>
             
             <div className="mt-4 md:mt-0 flex gap-2">

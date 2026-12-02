@@ -33,7 +33,7 @@ const Session2FerrisWheel = () => {
 
       <section id="intro">
         <h2 className="text-2xl font-bold mb-4">Povestea lecției</h2>
-        <p>Parcul de distracții TechMinds își deschide cea mai înaltă atracție: roata panoramică!</p>
+        <p>Parcul de distracții ArkyEdu își deschide cea mai înaltă atracție: roata panoramică!</p>
         <p>Pentru siguranța pasagerilor LEGO, trebuie să implementăm semnale de culoare:</p>
         <ul className="list-disc ml-6 mt-2 text-gray-700">
             <li><strong>Verde</strong> – urcare și coborâre</li>

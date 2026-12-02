@@ -271,7 +271,7 @@ const RobloxLesson6 = () => {
             />
             <div className="bg-gradient-to-r from-gray-50 to-gray-100 p-6 rounded-xl border border-blue-200 mb-6">
               <p>
-                Apoi, din Explorer: <span className="path">Workspace → numele tău din Roblox Studio (în cazul meu trainer_TechMinds) → Animate</span> și copiem modulul Animate prin Click dreapta apoi <span className="font-bold">Copy</span>, urmând să lipim conținutul în <span className="path">StarterCharacterScripts</span> din folderul <span className="path">StarterPlayer</span>.
+                Apoi, din Explorer: <span className="path">Workspace → numele tău din Roblox Studio (în cazul meu trainer_ArkyEdu) → Animate</span> și copiem modulul Animate prin Click dreapta apoi <span className="font-bold">Copy</span>, urmând să lipim conținutul în <span className="path">StarterCharacterScripts</span> din folderul <span className="path">StarterPlayer</span>.
               </p>
             </div>
             <ImageModal

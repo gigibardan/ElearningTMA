@@ -12,7 +12,7 @@ import { motion } from 'framer-motion';
 
 const HomePage = () => {
   useEffect(() => {
-    document.title = "TechMinds Academy - Cursuri de Programare pentru Copii";
+    document.title = "ArkyEdu - Cursuri de Programare pentru Copii";
   }, []);
 
   const container = {
@@ -225,7 +225,7 @@ const HomePage = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.7, delay: 0.2 }}
                   className="text-3xl md:text-5xl font-bold mb-6 leading-tight">
-                  TechMinds Academy
+                  ArkyEdu
                   <span className="block text-yellow-300">Programare pentru Copii</span>
                 </motion.h1>
                 <motion.p 
@@ -283,7 +283,7 @@ const HomePage = () => {
         <section className="py-16 bg-white">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold mb-4 text-gray-800">De ce să alegi TechMinds Academy?</h2>
+              <h2 className="text-3xl font-bold mb-4 text-gray-800">De ce să alegi ArkyEdu?</h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 De la gândire creativă la rezolvarea problemelor - echipăm tinerii cu competențele digitale esențiale pentru viitorul lor.
               </p>

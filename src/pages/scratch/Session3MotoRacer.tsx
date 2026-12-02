@@ -96,7 +96,7 @@ const Session3MotoRacer = () => {
               />
               <div className="p-4 flex flex-col items-center">
                 <Button asChild className="w-full bg-green-500 hover:bg-green-600">
-                  <a href="https://elearning.techminds-academy.ro/content/scratch/motoracer.html" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
+                  <a href="https://elearning.arkyedu.com/content/scratch/motoracer.html" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center">
                     <Play className="h-4 w-4 mr-2" />
                     <span>Încearcă jocul final</span>
                   </a>

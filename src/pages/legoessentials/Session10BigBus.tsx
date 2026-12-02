@@ -35,8 +35,8 @@ const Session10BigBus = () => {
       <section id="intro">
   <h2 className="text-2xl font-bold mb-4">Povestea lecției</h2>
   <p>
-    După o zi plină de aventuri în parcul de distracții TechMinds, pasagerii LEGO trebuie să ajungă acasă.
-    Dar orașul TechMinds e modern – aici nu mai există șoferi! Pentru a ajunge în centrul orașului,
+    După o zi plină de aventuri în parcul de distracții ArkyEdu, pasagerii LEGO trebuie să ajungă acasă.
+    Dar orașul ArkyEdu e modern – aici nu mai există șoferi! Pentru a ajunge în centrul orașului,
     trebuie să iei un autobuz autonom care oprește singur în stații, folosind doar <strong>culorile</strong>.
   </p>
   <p className="mt-2">
