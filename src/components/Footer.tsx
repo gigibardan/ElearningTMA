@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Youtube, Mail } from 'lucide-react';
+import { Mail, ExternalLink, Heart } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -16,17 +16,15 @@ const Footer = () => {
             <p className="mb-6">
               Ajutăm copiii să treacă de la consumatori la creatori de tehnologie prin metode de învățare interactive și proiecte practice.
             </p>
-            <div className="flex space-x-4">
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Facebook className="h-6 w-6" />
-              </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Instagram className="h-6 w-6" />
-              </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Youtube className="h-6 w-6" />
-              </a>
-            </div>
+            <a
+              href="https://arkyedu.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center text-blue-400 hover:text-white transition-colors font-medium"
+            >
+              Platforma principală: arkyedu.com
+              <ExternalLink className="h-4 w-4 ml-2" />
+            </a>
           </div>
 
           {/* Cursuri */}
@@ -34,27 +32,27 @@ const Footer = () => {
             <h3 className="text-white text-xl font-bold mb-6">Cursuri Populare</h3>
             <ul className="space-y-3">
               <li>
-                <Link to="/scratch" className="text-gray-400 hover:text-white transition-colors">
+                <Link to="/courses/scratch" className="text-gray-400 hover:text-white transition-colors">
                   Scratch - Laboratorul de Jocuri
                 </Link>
               </li>
               <li>
-                <Link to="/appinventor" className="text-gray-400 hover:text-white transition-colors">
+                <Link to="/courses/appinventor" className="text-gray-400 hover:text-white transition-colors">
                   App Inventor - Aplicații Mobile
                 </Link>
               </li>
               <li>
-                <Link to="/roblox-lua" className="text-gray-400 hover:text-white transition-colors">
+                <Link to="/courses/robloxlua" className="text-gray-400 hover:text-white transition-colors">
                   Roblox Lua - Dezvoltare Jocuri
                 </Link>
               </li>
               <li>
-                <Link to="/python" className="text-gray-400 hover:text-white transition-colors">
+                <Link to="/courses/python" className="text-gray-400 hover:text-white transition-colors">
                   Python - De la Cod la Aplicații
                 </Link>
               </li>
               <li>
-                <Link to="/#courses" className="text-gray-400 hover:text-white transition-colors">
+                <Link to="/courses" className="text-gray-400 hover:text-white transition-colors">
                   Vezi toate cursurile
                 </Link>
               </li>
@@ -71,23 +69,24 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                  Despre Noi
-                </a>
+                <Link to="/courses" className="text-gray-400 hover:text-white transition-colors">
+                  Tutoriale și cursuri
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                  Întrebări Frecvente
-                </a>
+                <Link to="/about" className="text-gray-400 hover:text-white transition-colors">
+                  Despre noi
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                  Termeni și Condiții
-                </a>
+                <Link to="/contact" className="text-gray-400 hover:text-white transition-colors">
+                  Contact
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                  Politica de Confidențialitate
+                <a href="https://arkyedu.com/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors inline-flex items-center">
+                  ArkyEdu - platforma principală
+                  <ExternalLink className="h-3 w-3 ml-1" />
                 </a>
               </li>
             </ul>
@@ -99,7 +98,7 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-center">
                 <Mail className="h-6 w-6 mr-3 text-gray-400 flex-shrink-0" />
-                <span>contact@arkyedu.com</span>
+                <a href="mailto:contact@arkyedu.com" className="hover:text-white transition-colors">contact@arkyedu.com</a>
               </li>
             </ul>
           </div>
@@ -109,7 +108,11 @@ const Footer = () => {
 
         <div className="text-center">
           <p className="text-gray-500">
-            © {currentYear} ArkyEdu. Toate drepturile rezervate.
+            © {currentYear} <a href="https://arkyedu.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">ArkyEdu</a>. Toate drepturile rezervate.
+          </p>
+          <p className="text-gray-500 mt-2 inline-flex items-center">
+            Powered by Gigi
+            <Heart className="h-4 w-4 ml-1 text-red-500 fill-red-500" />
           </p>
         </div>
       </div>

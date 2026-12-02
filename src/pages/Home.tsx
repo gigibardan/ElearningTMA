@@ -46,7 +46,7 @@ const Home = () => {
                   Învață să programezi <span className="text-yellow-300">în mod distractiv!</span>
                 </h1>
                 <p className="text-xl mb-8 text-white/90 max-w-lg">
-                  Cursuri interactive de programare pentru copii și adolescenți, adaptate pentru fiecare nivel de vârstă și experiență.
+                  Cursuri interactive de programare pentru copii și adolescenți, adaptate pentru fiecare nivel de vârstă și experiență. Aici găsești tutorialele și cursurile practice ale platformei <a href="https://arkyedu.com/" target="_blank" rel="noopener noreferrer" className="underline font-semibold hover:text-yellow-300">ArkyEdu</a>.
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <Button asChild size="lg" className="bg-white text-course-purple hover:bg-gray-100 hover:scale-105 transition-transform shadow-lg">
@@ -66,6 +66,16 @@ const Home = () => {
                     <Link to="/about">
                       <span>Despre noi</span>
                     </Link>
+                  </Button>
+                  <Button
+                    asChild
+                    size="lg"
+                    variant="secondary"
+                    className="bg-white/20 backdrop-blur-sm border-2 border-white text-white hover:bg-white hover:text-course-purple transition-colors shadow-lg"
+                  >
+                    <a href="https://arkyedu.com/" target="_blank" rel="noopener noreferrer">
+                      <span>Platforma ArkyEdu</span>
+                    </a>
                   </Button>
                 </div>
               </motion.div>
@@ -87,8 +97,8 @@ const Home = () => {
 
                   {/* Logo with refined styling */}
                   <img
-                    src="/logo.svg"
-                    alt="ArkyEdu Logo"
+                    src="/assets/images/arky/arky-mascot.webp"
+                    alt="Arky, mascota ArkyEdu"
                     className="relative z-10 max-w-full h-auto max-h-80 object-contain filter drop-shadow-2xl"
                   />
 
